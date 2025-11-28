@@ -1,4 +1,4 @@
-# CareerLoop — Multi-Container Django + React Job Portal
+# CareerLoop — Django + React Job Portal
 
 This repository contains a Job Portal application with a Django REST API backend and a React frontend. The backend exposes endpoints for authentication, company management, job postings, applications, and seeker profiles; the frontend connects to these APIs using an axios instance in `frontend/src/services/_axiosInstance.js`.
 
